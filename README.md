@@ -22,8 +22,8 @@ Earbud Share is a free, open-source macOS app for listening together from one Ma
     <th>Share the Mac’s audio</th>
   </tr>
   <tr>
-    <td><a href="docs/images/choose-bluetooth-devices.png"><img src="docs/images/choose-bluetooth-devices.png" width="470" alt="Earbud Share in light mode with four example Bluetooth audio devices selected and Start Sharing enabled"></a></td>
-    <td><a href="docs/images/sharing-mac-audio.png"><img src="docs/images/sharing-mac-audio.png" width="470" alt="Earbud Share in light mode showing an example sharing session and a Stop Sharing button"></a></td>
+    <td><a href="docs/images/choose-bluetooth-devices-light.png"><img src="docs/images/choose-bluetooth-devices-light.png" width="470" alt="Earbud Share in light mode with four example Bluetooth audio devices selected and Start Sharing enabled"></a></td>
+    <td><a href="docs/images/sharing-mac-audio-light.png"><img src="docs/images/sharing-mac-audio-light.png" width="470" alt="Earbud Share in light mode showing an example sharing session and a Stop Sharing button"></a></td>
   </tr>
 </table>
 
