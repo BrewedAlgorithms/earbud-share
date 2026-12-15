@@ -21,3 +21,7 @@ open "dist/Earbud Share.app"
 ```
 
 The build produces a locally signed app for Apple silicon and Intel Macs running macOS 14 or later.
+
+## Build the macOS installer
+
+Run `./build-installer.sh` to build the app and package it into `dist/Earbud-Share-<version>.pkg`. The package installs the app in `/Applications`. The locally built package is unsigned.
