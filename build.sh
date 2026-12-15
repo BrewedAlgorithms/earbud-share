@@ -32,6 +32,7 @@ done
 iconutil -c icns "$iconset" -o "$app_bundle/Contents/Resources/EarbudShare.icns"
 
 cp "$project_dir/Resources/Info.plist" "$app_bundle/Contents/Info.plist"
+cp "$project_dir/LICENSE" "$app_bundle/Contents/Resources/LICENSE"
 codesign --force --sign - "$app_bundle"
 
 mkdir -p "$project_dir/dist"
